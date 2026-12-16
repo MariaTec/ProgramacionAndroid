@@ -47,13 +47,13 @@ fun whenAndMutableList() {
 
 /*fun interfaces() {
     println("Interfaces")
-    val contact: SafeInfo = Contact("MariaRamos1", 22,"986756892", "Maria Ramos")
+    val contact: SafeInfo = Contact("MariaRamos1", 22,"5557654321", "Maria Ramos")
     println(contact.getInfo())
 }*/
 
 /*fun dataClass() {
     println("Clases (modelo de datos, entidad u objetos)") //otra forma de referirse a las clases
-    val contact: Contact = Contact("AlvinSal", 27, "9812242350", "Maria Ramos") //lo que se realizo fue una instancia para una clase para considerarlo un objeto
+    val contact: Contact = Contact("AlvinSal", 27, "5551234567", "Maria Ramos") //lo que se realizo fue una instancia para una clase para considerarlo un objeto
     println(contact) //data class convierte u optimiza la clase en un modelo de datos (muestra toda la informacion del objeto contacto), se puede acceder a las propiedades sin conviertilo en data class: contact.phone
     println(contact.phone)
     println(contact.realName)

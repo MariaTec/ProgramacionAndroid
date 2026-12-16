@@ -1,4 +1,4 @@
-package com.exampl.miprimerandroid01
+package com.example.miprimerandroid01
 
 import android.os.Bundle
 import android.view.View

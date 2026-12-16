@@ -33,7 +33,7 @@ Prácticas de la materia de programación móvil: siete proyectos de Android Stu
 Clona el repositorio:
 
 ```bash
-git clone https://github.com/MariaTec/ProgramacionWeb.git
+git clone https://github.com/MariaTec/ProgramacionAndroid.git
 ```
 
 1. En Android Studio elige **File → Open** y selecciona **la carpeta de un proyecto** (por ejemplo `MiPrimeraAppVisualKT`), no la raíz del repositorio.
